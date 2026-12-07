@@ -1,0 +1,14 @@
+{
+  "name": "stacks",
+  "version": "1.0.0",
+  "description": "Search and save to your Stacks library (betterstacks.com) from Claude Code: the links, articles, posts, repos and notes you saved while browsing.",
+  "author": {
+    "name": "BetterStacks",
+    "url": "https://betterstacks.com"
+  },
+  "homepage": "https://betterstacks.com/mcp",
+  "repository": "https://github.com/BetterStacks/stacks-skill",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://betterstacks.com/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

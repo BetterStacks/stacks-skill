@@ -1,0 +1,17 @@
+{
+  "name": "betterstacks",
+  "owner": {
+    "name": "BetterStacks",
+    "url": "https://betterstacks.com"
+  },
+  "plugins": [
+    {
+      "name": "stacks",
+      "source": "./",
+      "description": "Search and save to your Stacks library: the Stacks connector plus the skill that teaches Claude when and how to use it."
+    }
+  ],
+  "metadata": {
+    "description": "Stacks for Claude Code: search and save to your Stacks library."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "stacks": { "type": "http", "url": "https://app.betterstacks.com/api/mcp" }
+  }
+}
